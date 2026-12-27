@@ -33,12 +33,17 @@ const ingredientsCard = document.getElementById('ingredients-card');
 const ingEtawa = document.getElementById('ing-etawa');
 const ingJahe = document.getElementById('ing-jahe');
 const ingHitawa = document.getElementById('ing-hitawa');
+const productSlot = document.getElementById('product-slot');
+const productPhoto = document.getElementById('product-photo');
+const productSheen = document.getElementById('product-sheen');
 const refCompare = document.getElementById('ref-compare');
 const hud = document.getElementById('hud');
 const btnPlay = document.getElementById('btn-play');
 const scrubber = document.getElementById('scrubber');
 const timeReadout = document.getElementById('time-readout');
 const btnRef = document.getElementById('btn-ref');
+const btnProductPhoto = document.getElementById('btn-product-photo');
+const inputProductPhoto = document.getElementById('input-product-photo');
 const stageButtonsWrap = document.getElementById('stage-buttons');
 
 scrubber.max = String(timeline.duration);
@@ -433,7 +438,7 @@ anchorSinovial.position.set(0.48, -0.05, 0.24);
 jointGroup.add(anchorSinovial);
 
 const anchorCup = new THREE.Object3D();
-anchorCup.position.set(-0.22, 0.55, 0.25);
+anchorCup.position.set(0.18, 0.55, 0.25);
 cupGroup.add(anchorCup);
 
 let currentSec = 0;
@@ -556,7 +561,9 @@ window.seekTo = (seconds) => {
   camera.position.set(Math.sin(t * 0.25) * 0.09, camY, camZ);
   camera.lookAt(0, lerp(0.0, -0.35, pEnding), 0);
 
-  jointGroup.position.set(lerp(0, -0.1, pEnding), lerp(0, 0.58, pEnding), 0);
+  jointGroup.position.set(lerp(0, -0.04, pEnding), lerp(0, 0.88, pEnding), 0);
+  const jointScale = lerp(1.0, 0.76, pEnding);
+  jointGroup.scale.setScalar(jointScale);
   jointGroup.rotation.y = Math.sin(t * 0.42) * 0.22 + lerp(0.28, 0.08, pCutaway);
 
   glassCapsuleMat.opacity = lerp(0.92, 0.42, pCutaway) * (1 - pEnding * 0.75);
@@ -595,10 +602,24 @@ window.seekTo = (seconds) => {
   });
 
   cupGroup.visible = pEnding > 0.01;
-  cupGroup.position.set(0.32, lerp(-2.25, -1.52, pEnding), 0.35);
+  cupGroup.position.set(lerp(0.32, 0.56, pEnding), lerp(-2.25, -0.96, pEnding), lerp(0.35, 0.48, pEnding));
   cupGroup.rotation.y = t * 0.18;
   cupMat.opacity = pEnding;
   foamMat.opacity = pEnding;
+
+  const pBox = smoothstep(s4 - 0.3, s4 + 1.0, t);
+  if (productSlot) {
+    productSlot.style.opacity = pBox.toFixed(3);
+    const boxY = lerp(26, Math.sin(t * 1.45) * 5, pBox);
+    const boxScale = lerp(0.92, 1.0 + Math.sin(t * 2.1) * 0.014, pBox);
+    const boxTiltY = Math.sin(t * 0.85) * 3.5;
+    productSlot.style.transform = `translateY(${boxY.toFixed(1)}px) scale(${boxScale.toFixed(4)}) perspective(700px) rotateY(${boxTiltY.toFixed(2)}deg)`;
+    productSlot.setAttribute('aria-hidden', pBox > 0.05 ? 'false' : 'true');
+  }
+  if (productSheen) {
+    const sweep = ((t % 3.0) / 3.0) * 240 - 120;
+    productSheen.style.transform = `translateX(${sweep.toFixed(1)}%)`;
+  }
 
   composer.render();
 
@@ -652,6 +673,21 @@ btnRef.addEventListener('click', () => {
   btnRef.classList.toggle('active', showing);
   updateOverlaysAndHUD(currentSec);
 });
+
+let customProductObjectUrl = null;
+if (btnProductPhoto && inputProductPhoto && productPhoto) {
+  btnProductPhoto.addEventListener('click', () => inputProductPhoto.click());
+  inputProductPhoto.addEventListener('change', (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    if (customProductObjectUrl) URL.revokeObjectURL(customProductObjectUrl);
+    customProductObjectUrl = URL.createObjectURL(file);
+    productPhoto.src = customProductObjectUrl;
+    btnProductPhoto.textContent = `📷 ${file.name.slice(0, 18)}`;
+    btnProductPhoto.classList.add('active');
+    window.seekTo(Math.max(timeline.scenes[4].start + 1.5, currentSec));
+  });
+}
 
 window.addEventListener('keydown', (e) => {
   if (e.key === 'h' || e.key === 'H') {

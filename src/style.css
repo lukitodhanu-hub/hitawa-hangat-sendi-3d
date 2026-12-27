@@ -266,6 +266,77 @@ body.render-mode #stage-frame {
   box-shadow: 0 0 18px rgba(251, 191, 36, 0.28);
 }
 
+#product-slot {
+  position: absolute;
+  left: 6.5%;
+  bottom: 31.5%;
+  width: 39%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  z-index: 6;
+  opacity: 0;
+  transform: translateY(24px) scale(0.92);
+  pointer-events: none;
+  will-change: opacity, transform;
+}
+
+.product-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  padding: 6px;
+  border-radius: 16px;
+  background: linear-gradient(155deg, rgba(251, 191, 36, 0.52), rgba(56, 189, 248, 0.3) 52%, rgba(15, 23, 42, 0.92));
+  box-shadow:
+    0 24px 54px rgba(0, 0, 0, 0.86),
+    0 0 28px rgba(251, 191, 36, 0.24),
+    inset 0 1px 1px rgba(255, 255, 255, 0.35);
+  overflow: hidden;
+}
+
+.product-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #0b1220;
+  border-radius: 11px;
+  display: block;
+}
+
+.product-sheen {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 28%,
+    rgba(255, 255, 255, 0.28) 48%,
+    transparent 68%
+  );
+  transform: translateX(-120%);
+  pointer-events: none;
+}
+
+.product-tag {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #fbbf24, #f59e0b);
+  color: #090d16;
+  font-size: clamp(8px, 1.05vh, 15px);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  box-shadow: 0 6px 16px rgba(245, 158, 11, 0.35);
+}
+
+.product-sub {
+  font-size: clamp(8px, 1.05vh, 15px);
+  font-weight: 600;
+  color: #e2e8f0;
+  text-align: center;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+}
+
 #caption-box {
   position: absolute;
   left: 8%;
