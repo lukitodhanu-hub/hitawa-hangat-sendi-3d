@@ -1,0 +1,14 @@
+node_modules/
+dist/
+public/downloads/
+vo_parts/
+vo_list.txt
+vo_raw.mp3
+voiceover.mp3
+voiceover.wav
+final_3d_explainer.mp4
+.env*
+*.log
+*.zip
+__pycache__/
+*.pyc

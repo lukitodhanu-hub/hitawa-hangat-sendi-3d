@@ -1,0 +1,164 @@
+{
+  "slug": "hitawa-3d-cutaway-sendi",
+  "format": "hitawa-edu-3d-cutaway",
+  "judul_video": "Bengkel Pelumas Sendi: Kenapa Sendi Bunyi & Kaku Pagi Hari?",
+  "nama_seri": "Bengkel Alami Tubuh",
+  "tema": "cairan sinovial, kelenturan sendi & kehangatan jahe",
+  "resolusi": "1080x1920",
+  "fps": 60,
+  "durasi_target": "sekitar 1,5-2 menit",
+  "catatan": "Naskah 20 baris sesuai gaya Hitawa sebelumnya, angka ditulis huruf, 2 sumber resmi (Kemenkes + MedlinePlus), tanpa klaim menyembuhkan. Render dilakukan di Google Colab.",
+  "watermark": "Lavia Herbal",
+  "baris": [
+    {
+      "id": "b01",
+      "tahap": 1,
+      "bagian": "hook",
+      "narasi": "Kenapa sendi lutut sering berbunyi dan terasa kaku saat pertama kali dilangkahkan pagi hari?",
+      "teks_layar": "Sendi kaku pagi hari?"
+    },
+    {
+      "id": "b02",
+      "tahap": 2,
+      "bagian": "janji",
+      "narasi": "Di dalam setiap sendi bergerak ada bengkel pelumas alami. Dan bagian ketiga mengungkap kebiasaan pagi yang membangunkannya kembali.",
+      "teks_layar": "Pelumas alami sendi"
+    },
+    {
+      "id": "b03",
+      "tahap": 2,
+      "bagian": "jawaban",
+      "narasi": "Cairan kental bernama cairan sinovial melapisi tulang rawan agar gerakan sendi nyaris tanpa gesekan.",
+      "teks_layar": "Cairan sinovial anti-gesek"
+    },
+    {
+      "id": "b04",
+      "tahap": 2,
+      "bagian": "sumber",
+      "narasi": "Kementerian Kesehatan mengingatkan, kesehatan sendi sering baru diperhatikan saat muncul kaku padahal perlu dijaga sejak muda.",
+      "teks_layar": "Kemenkes RI: jaga sendi sejak muda",
+      "sumber": {
+        "nama": "Kementerian Kesehatan RI",
+        "url": "https://keslan.kemkes.go.id/view_artikel/4291/menjaga-kesehatan-sendi-sejak-usia-muda",
+        "kutipan": "Kesehatan sendi sering kali baru diperhatikan ketika muncul keluhan nyeri atau kaku. Padahal, menjaga sendi sebaiknya dimulai sejak usia muda."
+      }
+    },
+    {
+      "id": "b05",
+      "tahap": 2,
+      "bagian": "hal_1",
+      "narasi": "Proses pertama, saat kita tidur diam berjam-jam, sirkulasi cairan pelumas ikut melambat di dalam kapsul.",
+      "teks_layar": "Pelumas melambat saat tidur diam"
+    },
+    {
+      "id": "b06",
+      "tahap": 2,
+      "bagian": "hal_1",
+      "narasi": "Begitu langsung berdiri mendadak, ruang sendi belum terbasahi merata sehingga terasa seret sesaat.",
+      "teks_layar": "Ruang sendi belum merata"
+    },
+    {
+      "id": "b07",
+      "tahap": 3,
+      "bagian": "hal_2",
+      "narasi": "Proses kedua, kurang minum dan jarang bergerak membuat kelenturan jaringan sekitar sendi ikut berkurang.",
+      "teks_layar": "Kurang gerak & kurang cairan"
+    },
+    {
+      "id": "b08",
+      "tahap": 3,
+      "bagian": "sumber",
+      "narasi": "MedlinePlus menjelaskan, rasa nyeri, kaku, atau sulit bergerak pada sendi bisa menandakan gangguan pada area sendi.",
+      "teks_layar": "MedlinePlus NIH: pantau kaku sendi",
+      "sumber": {
+        "nama": "MedlinePlus, NIH (AS)",
+        "url": "https://medlineplus.gov/arthritis.html",
+        "kutipan": "If you feel pain and stiffness in your body or have trouble moving around, you might have arthritis. Any disorder that affects the joints is often called arthritis."
+      }
+    },
+    {
+      "id": "b09",
+      "tahap": 3,
+      "bagian": "hal_3",
+      "narasi": "Kebiasaan ketiga, gerakkan lutut dan pergelangan secara perlahan sebelum bangkit dari tempat tidur.",
+      "teks_layar": "Pemanasan lembut di pagi hari"
+    },
+    {
+      "id": "b10",
+      "tahap": 3,
+      "bagian": "hal_3",
+      "narasi": "Gerakan lembut memompa cairan sinovial kembali melumasi seluruh permukaan tulang rawan.",
+      "teks_layar": "Pelumas menyebar merata"
+    },
+    {
+      "id": "b11",
+      "tahap": 4,
+      "bagian": "ringkasan",
+      "narasi": "Jadi urutannya: diam lama memperlambat pelumas, gerak perlahan memompanya lagi, dan hidrasi menjaganya tetap lentur.",
+      "teks_layar": "Diam → Pompa → Lentur"
+    },
+    {
+      "id": "b12",
+      "tahap": 4,
+      "bagian": "ringkasan",
+      "narasi": "Jaga berat badan ideal agar bantalan rawan tidak menanggung tekanan berlebih setiap melangkah.",
+      "teks_layar": "Jaga berat badan seimbang"
+    },
+    {
+      "id": "b13",
+      "tahap": 4,
+      "bagian": "ringkasan",
+      "narasi": "Segera periksa ke dokter jika sendi bengkak merah, panas, atau kaku berlangsung lama.",
+      "teks_layar": "Periksa ke dokter bila bengkak"
+    },
+    {
+      "id": "b14",
+      "tahap": 5,
+      "bagian": "jembatan",
+      "narasi": "Selain jalan pagi dan minum air cukup, lengkapi rutinitas harian dengan asupan minuman hangat bernutrisi.",
+      "teks_layar": "Gerak & asupan hangat harian"
+    },
+    {
+      "id": "b15",
+      "tahap": 5,
+      "bagian": "bahan",
+      "narasi": "Salah satu pilihan asupan harian adalah susu kambing etawa, sumber kalsium dan protein yang mudah dicerna.",
+      "teks_layar": "Susu kambing etawa: kalsium & protein"
+    },
+    {
+      "id": "b16",
+      "tahap": 5,
+      "bagian": "bahan",
+      "narasi": "Dipadukan dengan jahe, rempah penghangat yang sejak dulu dipakai dalam racikan minuman harian.",
+      "teks_layar": "Susu etawa + jahe hangat"
+    },
+    {
+      "id": "b17",
+      "tahap": 5,
+      "bagian": "bahan",
+      "narasi": "Paduan susu kambing etawa dan jahe inilah yang ada di Hitawa, sebagai asupan minuman hangat setiap hari.",
+      "teks_layar": "Hitawa: paduan etawa & jahe"
+    },
+    {
+      "id": "b18",
+      "tahap": 5,
+      "bagian": "ringkasan",
+      "narasi": "Lakukan peregangan ringan dua menit setiap pagi sebelum aktivitas.",
+      "teks_layar": "Peregangan dua menit tiap pagi"
+    },
+    {
+      "id": "b19",
+      "tahap": 5,
+      "bagian": "ringkasan",
+      "narasi": "Konsistensi kecil setiap hari menjaga sendi tetap nyaman bergerak di usia lanjut.",
+      "teks_layar": "Konsisten menjaga sendi"
+    },
+    {
+      "id": "b20",
+      "tahap": 5,
+      "bagian": "ajakan",
+      "narasi": "Simpan video ini, dan bagikan ke orang tua yang sendinya sering kaku saat bangun pagi.",
+      "teks_layar": "Simpan & bagikan"
+    }
+  ]
+}

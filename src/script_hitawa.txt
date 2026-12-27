@@ -1,0 +1,24 @@
+NASKAH VOICEOVER 65 DETIK — HITAWA (GAYA 5-TAHAP 3D CUTAWAY)
+Topik: Kenapa Jahe & Susu Etawa Mendukung Kenyamanan Sendi Pagi?
+
+[TAHAP 1 — 00:00–00:08 | 1_start.png]
+Pernah merasa sendi lutut terasa kaku dan seret saat langkah pertama di pagi hari?
+
+[TAHAP 2 — 00:08–00:20 | 2_middle_1.png]
+Jika kapsul sendi dibuka, kita melihat dua ujung tulang rawan dilapisi cairan bening bernama cairan sinovial yang mengendap saat tidur diam.
+
+[TAHAP 3 — 00:20–00:35 | 3_middle_2.png]
+Begitu tubuh bergerak dan menerima kehangatan alami, sirkulasi mikro di sekitar sendi kembali aktif mengalirkan nutrisi ke jaringan rawan.
+
+[TAHAP 4 — 00:35–00:52 | 4_near_end.png]
+Cairan sinovial pun membasahi seluruh permukaan tulang rawan, menciptakan bantalan licin supaya setiap tekukan terasa ringan dan nyaman.
+
+[TAHAP 5 — 00:52–00:65 | 5_ending.png]
+Lengkapi peregangan pagi dengan Hitawa, paduan susu kambing etawa berkalsium dan jahe hangat untuk rutinitas sendi yang tetap nyaman bergerak.
+
+VISUAL STAGE CUE LIST:
+- 00.0s (start): "Pernah..." -> Kapsul lutut tertutup penuh, rim cahaya biru-dingin.
+- 08.0s (middle_1): "Jika kapsul..." -> Belahan 3D cutaway terbuka memperlihatkan femur, tibia, tulang rawan, dan ruang sinovial.
+- 20.0s (middle_2): "Begitu tubuh..." -> Zoom makro kapiler mikro menyala hangat + partikel nutrisi bergerak masuk.
+- 35.0s (near_end): "Cairan sinovial..." -> Lapisan emas cair membasahi bantalan rawan secara merata.
+- 52.0s (ending): "Lengkapi peregangan..." -> Pull-back sendi bercahaya hangat bersanding dengan cangkir Hitawa susu jahe.

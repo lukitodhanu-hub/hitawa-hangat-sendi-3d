@@ -1,0 +1,1637 @@
+{
+  "duration": 115.96,
+  "scenes": [
+    {
+      "id": "start",
+      "label": "Hook: Kenapa Sendi Bunyi & Kaku?",
+      "start": 0.0,
+      "end": 5.35
+    },
+    {
+      "id": "middle_1",
+      "label": "Cutaway: Pelumas Sinovial & Kemenkes",
+      "start": 5.35,
+      "end": 37.87
+    },
+    {
+      "id": "middle_2",
+      "label": "Aksi: Gerak Lembut & MedlinePlus",
+      "start": 37.87,
+      "end": 61.43
+    },
+    {
+      "id": "near_end",
+      "label": "Klimaks: Rangkuman & Waspada Dokter",
+      "start": 61.43,
+      "end": 78.6
+    },
+    {
+      "id": "ending",
+      "label": "Penutup: Susu Etawa + Jahe (Hitawa)",
+      "start": 78.6,
+      "end": 115.96
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01",
+      "tahap": 1,
+      "bagian": "hook",
+      "teks_layar": "Sendi kaku pagi hari?",
+      "sumber": null,
+      "start": 0.0,
+      "end": 5.35
+    },
+    {
+      "id": "b02",
+      "tahap": 2,
+      "bagian": "janji",
+      "teks_layar": "Pelumas alami sendi",
+      "sumber": null,
+      "start": 5.35,
+      "end": 12.97
+    },
+    {
+      "id": "b03",
+      "tahap": 2,
+      "bagian": "jawaban",
+      "teks_layar": "Cairan sinovial anti-gesek",
+      "sumber": null,
+      "start": 12.97,
+      "end": 18.79
+    },
+    {
+      "id": "b04",
+      "tahap": 2,
+      "bagian": "sumber",
+      "teks_layar": "Kemenkes RI: jaga sendi sejak muda",
+      "sumber": {
+        "nama": "Kementerian Kesehatan RI",
+        "url": "https://keslan.kemkes.go.id/view_artikel/4291/menjaga-kesehatan-sendi-sejak-usia-muda",
+        "kutipan": "Kesehatan sendi sering kali baru diperhatikan ketika muncul keluhan nyeri atau kaku. Padahal, menjaga sendi sebaiknya dimulai sejak usia muda."
+      },
+      "start": 18.79,
+      "end": 26.12
+    },
+    {
+      "id": "b05",
+      "tahap": 2,
+      "bagian": "hal_1",
+      "teks_layar": "Pelumas melambat saat tidur diam",
+      "sumber": null,
+      "start": 26.12,
+      "end": 32.17
+    },
+    {
+      "id": "b06",
+      "tahap": 2,
+      "bagian": "hal_1",
+      "teks_layar": "Ruang sendi belum merata",
+      "sumber": null,
+      "start": 32.17,
+      "end": 37.87
+    },
+    {
+      "id": "b07",
+      "tahap": 3,
+      "bagian": "hal_2",
+      "teks_layar": "Kurang gerak & kurang cairan",
+      "sumber": null,
+      "start": 37.87,
+      "end": 43.92
+    },
+    {
+      "id": "b08",
+      "tahap": 3,
+      "bagian": "sumber",
+      "teks_layar": "MedlinePlus NIH: pantau kaku sendi",
+      "sumber": {
+        "nama": "MedlinePlus, NIH (AS)",
+        "url": "https://medlineplus.gov/arthritis.html",
+        "kutipan": "If you feel pain and stiffness in your body or have trouble moving around, you might have arthritis. Any disorder that affects the joints is often called arthritis."
+      },
+      "start": 43.92,
+      "end": 50.61
+    },
+    {
+      "id": "b09",
+      "tahap": 3,
+      "bagian": "hal_3",
+      "teks_layar": "Pemanasan lembut di pagi hari",
+      "sumber": null,
+      "start": 50.61,
+      "end": 56.37
+    },
+    {
+      "id": "b10",
+      "tahap": 3,
+      "bagian": "hal_3",
+      "teks_layar": "Pelumas menyebar merata",
+      "sumber": null,
+      "start": 56.37,
+      "end": 61.43
+    },
+    {
+      "id": "b11",
+      "tahap": 4,
+      "bagian": "ringkasan",
+      "teks_layar": "Diam → Pompa → Lentur",
+      "sumber": null,
+      "start": 61.43,
+      "end": 68.18
+    },
+    {
+      "id": "b12",
+      "tahap": 4,
+      "bagian": "ringkasan",
+      "teks_layar": "Jaga berat badan seimbang",
+      "sumber": null,
+      "start": 68.18,
+      "end": 73.65
+    },
+    {
+      "id": "b13",
+      "tahap": 4,
+      "bagian": "ringkasan",
+      "teks_layar": "Periksa ke dokter bila bengkak",
+      "sumber": null,
+      "start": 73.65,
+      "end": 78.6
+    },
+    {
+      "id": "b14",
+      "tahap": 5,
+      "bagian": "jembatan",
+      "teks_layar": "Gerak & asupan hangat harian",
+      "sumber": null,
+      "start": 78.6,
+      "end": 84.71
+    },
+    {
+      "id": "b15",
+      "tahap": 5,
+      "bagian": "bahan",
+      "teks_layar": "Susu kambing etawa: kalsium & protein",
+      "sumber": null,
+      "start": 84.71,
+      "end": 90.88
+    },
+    {
+      "id": "b16",
+      "tahap": 5,
+      "bagian": "bahan",
+      "teks_layar": "Susu etawa + jahe hangat",
+      "sumber": null,
+      "start": 90.88,
+      "end": 96.35
+    },
+    {
+      "id": "b17",
+      "tahap": 5,
+      "bagian": "bahan",
+      "teks_layar": "Hitawa: paduan etawa & jahe",
+      "sumber": null,
+      "start": 96.35,
+      "end": 102.4
+    },
+    {
+      "id": "b18",
+      "tahap": 5,
+      "bagian": "ringkasan",
+      "teks_layar": "Peregangan dua menit tiap pagi",
+      "sumber": null,
+      "start": 102.4,
+      "end": 106.24
+    },
+    {
+      "id": "b19",
+      "tahap": 5,
+      "bagian": "ringkasan",
+      "teks_layar": "Konsisten menjaga sendi",
+      "sumber": null,
+      "start": 106.24,
+      "end": 110.95
+    },
+    {
+      "id": "b20",
+      "tahap": 5,
+      "bagian": "ajakan",
+      "teks_layar": "Simpan & bagikan",
+      "sumber": null,
+      "start": 110.95,
+      "end": 115.96
+    }
+  ],
+  "words": [
+    {
+      "word": "Kenapa",
+      "start": 0.15,
+      "end": 0.479
+    },
+    {
+      "word": "sendi",
+      "start": 0.507,
+      "end": 0.836
+    },
+    {
+      "word": "lutut",
+      "start": 0.864,
+      "end": 1.193
+    },
+    {
+      "word": "sering",
+      "start": 1.221,
+      "end": 1.55
+    },
+    {
+      "word": "berbunyi",
+      "start": 1.579,
+      "end": 1.907
+    },
+    {
+      "word": "dan",
+      "start": 1.936,
+      "end": 2.264
+    },
+    {
+      "word": "terasa",
+      "start": 2.293,
+      "end": 2.621
+    },
+    {
+      "word": "kaku",
+      "start": 2.65,
+      "end": 2.979
+    },
+    {
+      "word": "saat",
+      "start": 3.007,
+      "end": 3.336
+    },
+    {
+      "word": "pertama",
+      "start": 3.364,
+      "end": 3.693
+    },
+    {
+      "word": "kali",
+      "start": 3.721,
+      "end": 4.05
+    },
+    {
+      "word": "dilangkahkan",
+      "start": 4.079,
+      "end": 4.407
+    },
+    {
+      "word": "pagi",
+      "start": 4.436,
+      "end": 4.764
+    },
+    {
+      "word": "hari?",
+      "start": 4.793,
+      "end": 5.121
+    },
+    {
+      "word": "Di",
+      "start": 5.5,
+      "end": 5.872
+    },
+    {
+      "word": "dalam",
+      "start": 5.904,
+      "end": 6.275
+    },
+    {
+      "word": "setiap",
+      "start": 6.308,
+      "end": 6.679
+    },
+    {
+      "word": "sendi",
+      "start": 6.712,
+      "end": 7.083
+    },
+    {
+      "word": "bergerak",
+      "start": 7.116,
+      "end": 7.487
+    },
+    {
+      "word": "ada",
+      "start": 7.519,
+      "end": 7.891
+    },
+    {
+      "word": "bengkel",
+      "start": 7.923,
+      "end": 8.295
+    },
+    {
+      "word": "pelumas",
+      "start": 8.327,
+      "end": 8.699
+    },
+    {
+      "word": "alami.",
+      "start": 8.731,
+      "end": 9.103
+    },
+    {
+      "word": "Dan",
+      "start": 9.135,
+      "end": 9.507
+    },
+    {
+      "word": "bagian",
+      "start": 9.539,
+      "end": 9.91
+    },
+    {
+      "word": "ketiga",
+      "start": 9.943,
+      "end": 10.314
+    },
+    {
+      "word": "mengungkap",
+      "start": 10.347,
+      "end": 10.718
+    },
+    {
+      "word": "kebiasaan",
+      "start": 10.751,
+      "end": 11.122
+    },
+    {
+      "word": "pagi",
+      "start": 11.154,
+      "end": 11.526
+    },
+    {
+      "word": "yang",
+      "start": 11.558,
+      "end": 11.93
+    },
+    {
+      "word": "membangunkannya",
+      "start": 11.962,
+      "end": 12.334
+    },
+    {
+      "word": "kembali.",
+      "start": 12.366,
+      "end": 12.738
+    },
+    {
+      "word": "Cairan",
+      "start": 13.12,
+      "end": 13.479
+    },
+    {
+      "word": "kental",
+      "start": 13.511,
+      "end": 13.87
+    },
+    {
+      "word": "bernama",
+      "start": 13.901,
+      "end": 14.261
+    },
+    {
+      "word": "cairan",
+      "start": 14.292,
+      "end": 14.652
+    },
+    {
+      "word": "sinovial",
+      "start": 14.683,
+      "end": 15.042
+    },
+    {
+      "word": "melapisi",
+      "start": 15.074,
+      "end": 15.433
+    },
+    {
+      "word": "tulang",
+      "start": 15.464,
+      "end": 15.824
+    },
+    {
+      "word": "rawan",
+      "start": 15.855,
+      "end": 16.214
+    },
+    {
+      "word": "agar",
+      "start": 16.246,
+      "end": 16.605
+    },
+    {
+      "word": "gerakan",
+      "start": 16.636,
+      "end": 16.996
+    },
+    {
+      "word": "sendi",
+      "start": 17.027,
+      "end": 17.387
+    },
+    {
+      "word": "nyaris",
+      "start": 17.418,
+      "end": 17.777
+    },
+    {
+      "word": "tanpa",
+      "start": 17.809,
+      "end": 18.168
+    },
+    {
+      "word": "gesekan.",
+      "start": 18.199,
+      "end": 18.559
+    },
+    {
+      "word": "Kementerian",
+      "start": 18.94,
+      "end": 19.341
+    },
+    {
+      "word": "Kesehatan",
+      "start": 19.376,
+      "end": 19.778
+    },
+    {
+      "word": "mengingatkan,",
+      "start": 19.812,
+      "end": 20.214
+    },
+    {
+      "word": "kesehatan",
+      "start": 20.249,
+      "end": 20.65
+    },
+    {
+      "word": "sendi",
+      "start": 20.685,
+      "end": 21.086
+    },
+    {
+      "word": "sering",
+      "start": 21.121,
+      "end": 21.523
+    },
+    {
+      "word": "baru",
+      "start": 21.558,
+      "end": 21.959
+    },
+    {
+      "word": "diperhatikan",
+      "start": 21.994,
+      "end": 22.395
+    },
+    {
+      "word": "saat",
+      "start": 22.43,
+      "end": 22.831
+    },
+    {
+      "word": "muncul",
+      "start": 22.866,
+      "end": 23.268
+    },
+    {
+      "word": "kaku",
+      "start": 23.303,
+      "end": 23.704
+    },
+    {
+      "word": "padahal",
+      "start": 23.739,
+      "end": 24.14
+    },
+    {
+      "word": "perlu",
+      "start": 24.175,
+      "end": 24.576
+    },
+    {
+      "word": "dijaga",
+      "start": 24.611,
+      "end": 25.013
+    },
+    {
+      "word": "sejak",
+      "start": 25.048,
+      "end": 25.449
+    },
+    {
+      "word": "muda.",
+      "start": 25.484,
+      "end": 25.885
+    },
+    {
+      "word": "Proses",
+      "start": 26.27,
+      "end": 26.62
+    },
+    {
+      "word": "pertama,",
+      "start": 26.65,
+      "end": 27.0
+    },
+    {
+      "word": "saat",
+      "start": 27.03,
+      "end": 27.38
+    },
+    {
+      "word": "kita",
+      "start": 27.41,
+      "end": 27.76
+    },
+    {
+      "word": "tidur",
+      "start": 27.79,
+      "end": 28.14
+    },
+    {
+      "word": "diam",
+      "start": 28.17,
+      "end": 28.52
+    },
+    {
+      "word": "berjam-jam,",
+      "start": 28.55,
+      "end": 28.9
+    },
+    {
+      "word": "sirkulasi",
+      "start": 28.93,
+      "end": 29.28
+    },
+    {
+      "word": "cairan",
+      "start": 29.31,
+      "end": 29.66
+    },
+    {
+      "word": "pelumas",
+      "start": 29.69,
+      "end": 30.04
+    },
+    {
+      "word": "ikut",
+      "start": 30.07,
+      "end": 30.42
+    },
+    {
+      "word": "melambat",
+      "start": 30.45,
+      "end": 30.8
+    },
+    {
+      "word": "di",
+      "start": 30.83,
+      "end": 31.18
+    },
+    {
+      "word": "dalam",
+      "start": 31.21,
+      "end": 31.56
+    },
+    {
+      "word": "kapsul.",
+      "start": 31.59,
+      "end": 31.94
+    },
+    {
+      "word": "Begitu",
+      "start": 32.32,
+      "end": 32.699
+    },
+    {
+      "word": "langsung",
+      "start": 32.732,
+      "end": 33.11
+    },
+    {
+      "word": "berdiri",
+      "start": 33.143,
+      "end": 33.522
+    },
+    {
+      "word": "mendadak,",
+      "start": 33.555,
+      "end": 33.933
+    },
+    {
+      "word": "ruang",
+      "start": 33.966,
+      "end": 34.345
+    },
+    {
+      "word": "sendi",
+      "start": 34.378,
+      "end": 34.756
+    },
+    {
+      "word": "belum",
+      "start": 34.789,
+      "end": 35.168
+    },
+    {
+      "word": "terbasahi",
+      "start": 35.201,
+      "end": 35.579
+    },
+    {
+      "word": "merata",
+      "start": 35.612,
+      "end": 35.991
+    },
+    {
+      "word": "sehingga",
+      "start": 36.024,
+      "end": 36.402
+    },
+    {
+      "word": "terasa",
+      "start": 36.435,
+      "end": 36.814
+    },
+    {
+      "word": "seret",
+      "start": 36.847,
+      "end": 37.226
+    },
+    {
+      "word": "sesaat.",
+      "start": 37.258,
+      "end": 37.637
+    },
+    {
+      "word": "Proses",
+      "start": 38.02,
+      "end": 38.395
+    },
+    {
+      "word": "kedua,",
+      "start": 38.427,
+      "end": 38.802
+    },
+    {
+      "word": "kurang",
+      "start": 38.834,
+      "end": 39.209
+    },
+    {
+      "word": "minum",
+      "start": 39.241,
+      "end": 39.616
+    },
+    {
+      "word": "dan",
+      "start": 39.649,
+      "end": 40.023
+    },
+    {
+      "word": "jarang",
+      "start": 40.056,
+      "end": 40.43
+    },
+    {
+      "word": "bergerak",
+      "start": 40.463,
+      "end": 40.837
+    },
+    {
+      "word": "membuat",
+      "start": 40.87,
+      "end": 41.245
+    },
+    {
+      "word": "kelenturan",
+      "start": 41.277,
+      "end": 41.652
+    },
+    {
+      "word": "jaringan",
+      "start": 41.684,
+      "end": 42.059
+    },
+    {
+      "word": "sekitar",
+      "start": 42.091,
+      "end": 42.466
+    },
+    {
+      "word": "sendi",
+      "start": 42.499,
+      "end": 42.873
+    },
+    {
+      "word": "ikut",
+      "start": 42.906,
+      "end": 43.28
+    },
+    {
+      "word": "berkurang.",
+      "start": 43.313,
+      "end": 43.687
+    },
+    {
+      "word": "MedlinePlus",
+      "start": 44.07,
+      "end": 44.435
+    },
+    {
+      "word": "menjelaskan,",
+      "start": 44.466,
+      "end": 44.831
+    },
+    {
+      "word": "rasa",
+      "start": 44.863,
+      "end": 45.227
+    },
+    {
+      "word": "nyeri,",
+      "start": 45.259,
+      "end": 45.623
+    },
+    {
+      "word": "kaku,",
+      "start": 45.655,
+      "end": 46.02
+    },
+    {
+      "word": "atau",
+      "start": 46.051,
+      "end": 46.416
+    },
+    {
+      "word": "sulit",
+      "start": 46.448,
+      "end": 46.812
+    },
+    {
+      "word": "bergerak",
+      "start": 46.844,
+      "end": 47.208
+    },
+    {
+      "word": "pada",
+      "start": 47.24,
+      "end": 47.605
+    },
+    {
+      "word": "sendi",
+      "start": 47.636,
+      "end": 48.001
+    },
+    {
+      "word": "bisa",
+      "start": 48.033,
+      "end": 48.397
+    },
+    {
+      "word": "menandakan",
+      "start": 48.429,
+      "end": 48.793
+    },
+    {
+      "word": "gangguan",
+      "start": 48.825,
+      "end": 49.19
+    },
+    {
+      "word": "pada",
+      "start": 49.221,
+      "end": 49.586
+    },
+    {
+      "word": "area",
+      "start": 49.618,
+      "end": 49.982
+    },
+    {
+      "word": "sendi.",
+      "start": 50.014,
+      "end": 50.378
+    },
+    {
+      "word": "Kebiasaan",
+      "start": 50.76,
+      "end": 51.143
+    },
+    {
+      "word": "ketiga,",
+      "start": 51.176,
+      "end": 51.559
+    },
+    {
+      "word": "gerakkan",
+      "start": 51.592,
+      "end": 51.975
+    },
+    {
+      "word": "lutut",
+      "start": 52.008,
+      "end": 52.391
+    },
+    {
+      "word": "dan",
+      "start": 52.425,
+      "end": 52.807
+    },
+    {
+      "word": "pergelangan",
+      "start": 52.841,
+      "end": 53.224
+    },
+    {
+      "word": "secara",
+      "start": 53.257,
+      "end": 53.64
+    },
+    {
+      "word": "perlahan",
+      "start": 53.673,
+      "end": 54.056
+    },
+    {
+      "word": "sebelum",
+      "start": 54.089,
+      "end": 54.472
+    },
+    {
+      "word": "bangkit",
+      "start": 54.505,
+      "end": 54.888
+    },
+    {
+      "word": "dari",
+      "start": 54.922,
+      "end": 55.304
+    },
+    {
+      "word": "tempat",
+      "start": 55.338,
+      "end": 55.721
+    },
+    {
+      "word": "tidur.",
+      "start": 55.754,
+      "end": 56.137
+    },
+    {
+      "word": "Gerakan",
+      "start": 56.52,
+      "end": 56.914
+    },
+    {
+      "word": "lembut",
+      "start": 56.948,
+      "end": 57.342
+    },
+    {
+      "word": "memompa",
+      "start": 57.376,
+      "end": 57.77
+    },
+    {
+      "word": "cairan",
+      "start": 57.805,
+      "end": 58.198
+    },
+    {
+      "word": "sinovial",
+      "start": 58.233,
+      "end": 58.627
+    },
+    {
+      "word": "kembali",
+      "start": 58.661,
+      "end": 59.055
+    },
+    {
+      "word": "melumasi",
+      "start": 59.089,
+      "end": 59.483
+    },
+    {
+      "word": "seluruh",
+      "start": 59.517,
+      "end": 59.911
+    },
+    {
+      "word": "permukaan",
+      "start": 59.945,
+      "end": 60.339
+    },
+    {
+      "word": "tulang",
+      "start": 60.374,
+      "end": 60.768
+    },
+    {
+      "word": "rawan.",
+      "start": 60.802,
+      "end": 61.196
+    },
+    {
+      "word": "Jadi",
+      "start": 61.58,
+      "end": 61.973
+    },
+    {
+      "word": "urutannya:",
+      "start": 62.007,
+      "end": 62.399
+    },
+    {
+      "word": "diam",
+      "start": 62.433,
+      "end": 62.826
+    },
+    {
+      "word": "lama",
+      "start": 62.86,
+      "end": 63.253
+    },
+    {
+      "word": "memperlambat",
+      "start": 63.287,
+      "end": 63.679
+    },
+    {
+      "word": "pelumas,",
+      "start": 63.713,
+      "end": 64.106
+    },
+    {
+      "word": "gerak",
+      "start": 64.14,
+      "end": 64.533
+    },
+    {
+      "word": "perlahan",
+      "start": 64.567,
+      "end": 64.959
+    },
+    {
+      "word": "memompanya",
+      "start": 64.993,
+      "end": 65.386
+    },
+    {
+      "word": "lagi,",
+      "start": 65.42,
+      "end": 65.813
+    },
+    {
+      "word": "dan",
+      "start": 65.847,
+      "end": 66.239
+    },
+    {
+      "word": "hidrasi",
+      "start": 66.273,
+      "end": 66.666
+    },
+    {
+      "word": "menjaganya",
+      "start": 66.7,
+      "end": 67.093
+    },
+    {
+      "word": "tetap",
+      "start": 67.127,
+      "end": 67.519
+    },
+    {
+      "word": "lentur.",
+      "start": 67.553,
+      "end": 67.946
+    },
+    {
+      "word": "Jaga",
+      "start": 68.33,
+      "end": 68.692
+    },
+    {
+      "word": "berat",
+      "start": 68.724,
+      "end": 69.086
+    },
+    {
+      "word": "badan",
+      "start": 69.118,
+      "end": 69.48
+    },
+    {
+      "word": "ideal",
+      "start": 69.512,
+      "end": 69.874
+    },
+    {
+      "word": "agar",
+      "start": 69.905,
+      "end": 70.268
+    },
+    {
+      "word": "bantalan",
+      "start": 70.299,
+      "end": 70.662
+    },
+    {
+      "word": "rawan",
+      "start": 70.693,
+      "end": 71.055
+    },
+    {
+      "word": "tidak",
+      "start": 71.087,
+      "end": 71.449
+    },
+    {
+      "word": "menanggung",
+      "start": 71.481,
+      "end": 71.843
+    },
+    {
+      "word": "tekanan",
+      "start": 71.875,
+      "end": 72.237
+    },
+    {
+      "word": "berlebih",
+      "start": 72.268,
+      "end": 72.631
+    },
+    {
+      "word": "setiap",
+      "start": 72.662,
+      "end": 73.025
+    },
+    {
+      "word": "melangkah.",
+      "start": 73.056,
+      "end": 73.418
+    },
+    {
+      "word": "Segera",
+      "start": 73.8,
+      "end": 74.126
+    },
+    {
+      "word": "periksa",
+      "start": 74.154,
+      "end": 74.479
+    },
+    {
+      "word": "ke",
+      "start": 74.508,
+      "end": 74.833
+    },
+    {
+      "word": "dokter",
+      "start": 74.862,
+      "end": 75.187
+    },
+    {
+      "word": "jika",
+      "start": 75.215,
+      "end": 75.541
+    },
+    {
+      "word": "sendi",
+      "start": 75.569,
+      "end": 75.895
+    },
+    {
+      "word": "bengkak",
+      "start": 75.923,
+      "end": 76.249
+    },
+    {
+      "word": "merah,",
+      "start": 76.277,
+      "end": 76.602
+    },
+    {
+      "word": "panas,",
+      "start": 76.631,
+      "end": 76.956
+    },
+    {
+      "word": "atau",
+      "start": 76.985,
+      "end": 77.31
+    },
+    {
+      "word": "kaku",
+      "start": 77.338,
+      "end": 77.664
+    },
+    {
+      "word": "berlangsung",
+      "start": 77.692,
+      "end": 78.018
+    },
+    {
+      "word": "lama.",
+      "start": 78.046,
+      "end": 78.372
+    },
+    {
+      "word": "Selain",
+      "start": 78.75,
+      "end": 79.103
+    },
+    {
+      "word": "jalan",
+      "start": 79.134,
+      "end": 79.487
+    },
+    {
+      "word": "pagi",
+      "start": 79.518,
+      "end": 79.871
+    },
+    {
+      "word": "dan",
+      "start": 79.902,
+      "end": 80.255
+    },
+    {
+      "word": "minum",
+      "start": 80.286,
+      "end": 80.639
+    },
+    {
+      "word": "air",
+      "start": 80.67,
+      "end": 81.023
+    },
+    {
+      "word": "cukup,",
+      "start": 81.054,
+      "end": 81.407
+    },
+    {
+      "word": "lengkapi",
+      "start": 81.438,
+      "end": 81.791
+    },
+    {
+      "word": "rutinitas",
+      "start": 81.822,
+      "end": 82.175
+    },
+    {
+      "word": "harian",
+      "start": 82.206,
+      "end": 82.559
+    },
+    {
+      "word": "dengan",
+      "start": 82.59,
+      "end": 82.943
+    },
+    {
+      "word": "asupan",
+      "start": 82.974,
+      "end": 83.327
+    },
+    {
+      "word": "minuman",
+      "start": 83.358,
+      "end": 83.711
+    },
+    {
+      "word": "hangat",
+      "start": 83.742,
+      "end": 84.095
+    },
+    {
+      "word": "bernutrisi.",
+      "start": 84.126,
+      "end": 84.479
+    },
+    {
+      "word": "Salah",
+      "start": 84.86,
+      "end": 85.195
+    },
+    {
+      "word": "satu",
+      "start": 85.224,
+      "end": 85.558
+    },
+    {
+      "word": "pilihan",
+      "start": 85.587,
+      "end": 85.922
+    },
+    {
+      "word": "asupan",
+      "start": 85.951,
+      "end": 86.286
+    },
+    {
+      "word": "harian",
+      "start": 86.315,
+      "end": 86.65
+    },
+    {
+      "word": "adalah",
+      "start": 86.679,
+      "end": 87.013
+    },
+    {
+      "word": "susu",
+      "start": 87.042,
+      "end": 87.377
+    },
+    {
+      "word": "kambing",
+      "start": 87.406,
+      "end": 87.741
+    },
+    {
+      "word": "etawa,",
+      "start": 87.77,
+      "end": 88.105
+    },
+    {
+      "word": "sumber",
+      "start": 88.134,
+      "end": 88.468
+    },
+    {
+      "word": "kalsium",
+      "start": 88.497,
+      "end": 88.832
+    },
+    {
+      "word": "dan",
+      "start": 88.861,
+      "end": 89.196
+    },
+    {
+      "word": "protein",
+      "start": 89.225,
+      "end": 89.56
+    },
+    {
+      "word": "yang",
+      "start": 89.589,
+      "end": 89.923
+    },
+    {
+      "word": "mudah",
+      "start": 89.952,
+      "end": 90.287
+    },
+    {
+      "word": "dicerna.",
+      "start": 90.316,
+      "end": 90.651
+    },
+    {
+      "word": "Dipadukan",
+      "start": 91.03,
+      "end": 91.392
+    },
+    {
+      "word": "dengan",
+      "start": 91.424,
+      "end": 91.786
+    },
+    {
+      "word": "jahe,",
+      "start": 91.818,
+      "end": 92.18
+    },
+    {
+      "word": "rempah",
+      "start": 92.212,
+      "end": 92.574
+    },
+    {
+      "word": "penghangat",
+      "start": 92.605,
+      "end": 92.968
+    },
+    {
+      "word": "yang",
+      "start": 92.999,
+      "end": 93.362
+    },
+    {
+      "word": "sejak",
+      "start": 93.393,
+      "end": 93.755
+    },
+    {
+      "word": "dulu",
+      "start": 93.787,
+      "end": 94.149
+    },
+    {
+      "word": "dipakai",
+      "start": 94.181,
+      "end": 94.543
+    },
+    {
+      "word": "dalam",
+      "start": 94.575,
+      "end": 94.937
+    },
+    {
+      "word": "racikan",
+      "start": 94.968,
+      "end": 95.331
+    },
+    {
+      "word": "minuman",
+      "start": 95.362,
+      "end": 95.725
+    },
+    {
+      "word": "harian.",
+      "start": 95.756,
+      "end": 96.118
+    },
+    {
+      "word": "Paduan",
+      "start": 96.5,
+      "end": 96.808
+    },
+    {
+      "word": "susu",
+      "start": 96.835,
+      "end": 97.144
+    },
+    {
+      "word": "kambing",
+      "start": 97.171,
+      "end": 97.479
+    },
+    {
+      "word": "etawa",
+      "start": 97.506,
+      "end": 97.814
+    },
+    {
+      "word": "dan",
+      "start": 97.841,
+      "end": 98.15
+    },
+    {
+      "word": "jahe",
+      "start": 98.176,
+      "end": 98.485
+    },
+    {
+      "word": "inilah",
+      "start": 98.512,
+      "end": 98.82
+    },
+    {
+      "word": "yang",
+      "start": 98.847,
+      "end": 99.156
+    },
+    {
+      "word": "ada",
+      "start": 99.182,
+      "end": 99.491
+    },
+    {
+      "word": "di",
+      "start": 99.518,
+      "end": 99.826
+    },
+    {
+      "word": "Hitawa,",
+      "start": 99.853,
+      "end": 100.161
+    },
+    {
+      "word": "sebagai",
+      "start": 100.188,
+      "end": 100.497
+    },
+    {
+      "word": "asupan",
+      "start": 100.524,
+      "end": 100.832
+    },
+    {
+      "word": "minuman",
+      "start": 100.859,
+      "end": 101.167
+    },
+    {
+      "word": "hangat",
+      "start": 101.194,
+      "end": 101.503
+    },
+    {
+      "word": "setiap",
+      "start": 101.529,
+      "end": 101.838
+    },
+    {
+      "word": "hari.",
+      "start": 101.865,
+      "end": 102.173
+    },
+    {
+      "word": "Lakukan",
+      "start": 102.55,
+      "end": 102.907
+    },
+    {
+      "word": "peregangan",
+      "start": 102.938,
+      "end": 103.295
+    },
+    {
+      "word": "ringan",
+      "start": 103.326,
+      "end": 103.682
+    },
+    {
+      "word": "dua",
+      "start": 103.713,
+      "end": 104.07
+    },
+    {
+      "word": "menit",
+      "start": 104.101,
+      "end": 104.458
+    },
+    {
+      "word": "setiap",
+      "start": 104.489,
+      "end": 104.846
+    },
+    {
+      "word": "pagi",
+      "start": 104.877,
+      "end": 105.233
+    },
+    {
+      "word": "sebelum",
+      "start": 105.264,
+      "end": 105.621
+    },
+    {
+      "word": "aktivitas.",
+      "start": 105.652,
+      "end": 106.009
+    },
+    {
+      "word": "Konsistensi",
+      "start": 106.39,
+      "end": 106.724
+    },
+    {
+      "word": "kecil",
+      "start": 106.753,
+      "end": 107.088
+    },
+    {
+      "word": "setiap",
+      "start": 107.117,
+      "end": 107.451
+    },
+    {
+      "word": "hari",
+      "start": 107.48,
+      "end": 107.814
+    },
+    {
+      "word": "menjaga",
+      "start": 107.843,
+      "end": 108.178
+    },
+    {
+      "word": "sendi",
+      "start": 108.207,
+      "end": 108.541
+    },
+    {
+      "word": "tetap",
+      "start": 108.57,
+      "end": 108.904
+    },
+    {
+      "word": "nyaman",
+      "start": 108.933,
+      "end": 109.268
+    },
+    {
+      "word": "bergerak",
+      "start": 109.297,
+      "end": 109.631
+    },
+    {
+      "word": "di",
+      "start": 109.66,
+      "end": 109.994
+    },
+    {
+      "word": "usia",
+      "start": 110.023,
+      "end": 110.358
+    },
+    {
+      "word": "lanjut.",
+      "start": 110.387,
+      "end": 110.721
+    },
+    {
+      "word": "Simpan",
+      "start": 111.1,
+      "end": 111.386
+    },
+    {
+      "word": "video",
+      "start": 111.411,
+      "end": 111.696
+    },
+    {
+      "word": "ini,",
+      "start": 111.721,
+      "end": 112.007
+    },
+    {
+      "word": "dan",
+      "start": 112.032,
+      "end": 112.318
+    },
+    {
+      "word": "bagikan",
+      "start": 112.343,
+      "end": 112.628
+    },
+    {
+      "word": "ke",
+      "start": 112.653,
+      "end": 112.939
+    },
+    {
+      "word": "orang",
+      "start": 112.964,
+      "end": 113.25
+    },
+    {
+      "word": "tua",
+      "start": 113.275,
+      "end": 113.56
+    },
+    {
+      "word": "yang",
+      "start": 113.585,
+      "end": 113.871
+    },
+    {
+      "word": "sendinya",
+      "start": 113.896,
+      "end": 114.182
+    },
+    {
+      "word": "sering",
+      "start": 114.207,
+      "end": 114.492
+    },
+    {
+      "word": "kaku",
+      "start": 114.517,
+      "end": 114.803
+    },
+    {
+      "word": "saat",
+      "start": 114.828,
+      "end": 115.114
+    },
+    {
+      "word": "bangun",
+      "start": 115.139,
+      "end": 115.424
+    },
+    {
+      "word": "pagi.",
+      "start": 115.449,
+      "end": 115.735
+    }
+  ]
+}

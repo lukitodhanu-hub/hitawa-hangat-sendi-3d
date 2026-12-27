@@ -1,0 +1,17 @@
+{
+  "name": "hitawa-3d-cutaway-preview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 4173 --host 127.0.0.1",
+    "build": "vite build",
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
